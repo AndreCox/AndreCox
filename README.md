@@ -5,6 +5,7 @@
  
  ## 🔨 My Helpful Projects
  - [CPPR Studio](https://github.com/AndreCox/cppr-studio) ([live demo](https://andrecox.github.io/cppr-studio/)) A graphical design tool for multi-section concentric push-pull robots (CPPRs) — sizes every notch for maximum stiffness within the material strain limit and generates 3D-print / laser-cut fabrication files
+ - [KiCad SimSuite](https://github.com/AndreCox/Kicad_SimSuite) Simulation plugin for KiCad 9+: power integrity (DC IR-drop, electro-thermal), signal integrity (3D FDTD S-parameters, TDR, eye diagrams, crosstalk) and EM field analysis — inside KiCad or standalone
  - [KiCad Localizer](https://github.com/AndreCox/kicad_localizer) A CLI for localizing KiCad Projects with global dependencies (3D files, symbols, and footprints)
  - [Next Gen](https://github.com/AndreCox/next-gen) A CLI for creating projects with my Next Template
  - [PS3 Rich Presence](https://github.com/AndreCox/PS3-Rich-Presence-for-Discord-Rusty) A program for showing PS3 games in Discord
