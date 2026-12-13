@@ -3,8 +3,15 @@
 
  <img src="https://github-readme-stats.vercel.app/api?username=AndreCox&count_private=true"/>
  
- ## 🔨 My Helpful Projects
+ ## 🩺 Medical Robotics & CPPR Toolkit
+
+ Research toolchain for concentric push-pull robots (CPPRs) — from drawing a surgical trajectory on a skull model to an optimized, fabrication-ready robot design:
+ - [CPPR Core](https://github.com/AndreCox/cppr-core) Core kinematics and 3D Cosserat rod solver for multi-section concentric push-pull robots
+ - [Draw Curve on Skull](https://github.com/AndreCox/draw_curve_on_skull) ([live demo](https://andrecox.github.io/draw_curve_on_skull/)) Web tool for drawing surgical trajectories on 3D skull STL models — the curve defines the robot path
+ - [CPPR Curve Optimization](https://github.com/AndreCox/cppr_curve_optimization) Designs and optimizes multi-section CPPR robots for user-defined 3D curves, powered by cppr-core
  - [CPPR Studio](https://github.com/AndreCox/cppr-studio) ([live demo](https://andrecox.github.io/cppr-studio/)) A graphical design tool for multi-section concentric push-pull robots (CPPRs) — sizes every notch for maximum stiffness within the material strain limit and generates 3D-print / laser-cut fabrication files
+
+ ## 🔨 My Helpful Projects
  - [KiCad SimSuite](https://github.com/AndreCox/Kicad_SimSuite) Simulation plugin for KiCad 9+: power integrity (DC IR-drop, electro-thermal), signal integrity (3D FDTD S-parameters, TDR, eye diagrams, crosstalk) and EM field analysis — inside KiCad or standalone
  - [KiCad Localizer](https://github.com/AndreCox/kicad_localizer) A CLI for localizing KiCad Projects with global dependencies (3D files, symbols, and footprints)
  - [Next Gen](https://github.com/AndreCox/next-gen) A CLI for creating projects with my Next Template
